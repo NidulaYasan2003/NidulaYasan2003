@@ -1,6 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-<title>Nidula Yasan Pitigala • Web development &amp; cloud</title>
+<title>Nidula Yasan Pitigala • Full-stack development &amp; IoT</title>
 <defs>
+<style>
+@keyframes float{50%{transform:translateY(-10px)}}
+@keyframes blink{50%{opacity:.1}}
+@media(prefers-reduced-motion:no-preference){.code{animation:float 4s ease-in-out infinite}.cursor{animation:blink 1.2s steps(2) infinite}}
+</style>
 <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#091325"/><stop offset="1" stop-color="#142951"/></linearGradient>
 <linearGradient id="line"><stop stop-color="#55e6ce"/><stop offset="1" stop-color="#979aff"/></linearGradient>
 <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.1" fill="#99caff" opacity=".24"/></pattern>
@@ -10,11 +15,11 @@
 <g font-family="monospace" font-size="21" fill="#63ebd4" letter-spacing="3">
 <text x="59" y="77">@NidulaYasan2003</text>
 <text x="55" y="164" font-family="DejaVu Sans, sans-serif" font-size="61" font-weight="bold" letter-spacing="-2" fill="#f5f9ff">Nidula Yasan Pitigala</text>
-<text x="59" y="228" fill="#c4d6f7" letter-spacing="2">WEB DEVELOPMENT  /  CLOUD</text></g>
-<g fill="#102342" stroke="url(#line)" stroke-width="3" stroke-linejoin="round">
+<text x="59" y="228" fill="#c4d6f7" letter-spacing="2">FULL-STACK DEVELOPMENT  /  IoT</text></g>
+<rect class="cursor" x="540" y="207" width="12" height="24" fill="#63ebd4"/><g class="code"><g fill="#102342" stroke="url(#line)" stroke-width="3" stroke-linejoin="round">
 <path d="M837 195l134-67 134 67-134 67z"/>
 <path d="M837 150l134-67 134 67-134 67z"/>
 <path d="M837 105l134-67 134 67-134 67z"/>
 </g>
 <path d="M940 89l-32 16 32 16m62-32 32 16-32 16m-17-43-28 54" stroke="#68f1d9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-</svg>
+</g></svg>
