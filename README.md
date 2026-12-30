@@ -14,7 +14,7 @@
 
 ### 🚀 About me
 
-I'm an aspiring software engineer who likes working on both sides of the screen. Some days I'm building a checkout flow or designing a database. Other days I'm at my desk with an ESP32, figuring out how to get hardware and software talking to each other.
+I'm an aspiring IT&M Undergraduate who likes working on both sides of the screen. Some days I'm building a checkout flow or designing a database. Other days I'm at my desk with an ESP32, figuring out how to get hardware and software talking to each other.
 
 I also run [GearZone LK](https://gearzone.lk). Running a tech store has given me a practical way to learn system design. When someone brings a mouse back for a warranty claim, for example, I want to be able to trace it to the right invoice in seconds.
 
