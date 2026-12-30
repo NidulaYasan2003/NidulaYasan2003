@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="184" viewBox="0 0 1000 184"><title>GitHub activity over the past year</title><style>@media(prefers-reduced-motion:no-preference){@keyframes lift{50%{transform:translateY(-5px)}}.cup{animation:lift 3s ease-in-out infinite}}</style><g transform="translate(0 0)" font-family="DejaVu Sans,sans-serif" text-anchor="middle">
+<rect width="244" height="184" rx="18" fill="#101f39"/>
+<g transform="translate(122 47)" fill="#5fe6cd"><g class="cup" style="animation-delay:-0.0s">
+<path d="M-21-22H21Q21 8 4 11V21H16V27H-16V21H-4V11Q-21 8-21-22"/>
+<path d="M-20-15H-32Q-32 4-14 4M20-15H32Q32 4 14 4" fill="none" stroke="#5fe6cd" stroke-width="4"/>
+<path d="M0-16 3-9 11-9 5-4 7 4 0 0-7 4-5-4-11-9-3-9Z" fill="#101f39"/>
+</g></g>
+<text x="122" y="124" font-size="41" font-weight="bold" fill="#fff">···</text>
+<text x="122" y="159" font-size="21" fill="#5fe6cd">Commits</text></g><g transform="translate(252 0)" font-family="DejaVu Sans,sans-serif" text-anchor="middle">
+<rect width="244" height="184" rx="18" fill="#101f39"/>
+<g transform="translate(122 47)" fill="#91baff"><g class="cup" style="animation-delay:-0.55s">
+<path d="M-21-22H21Q21 8 4 11V21H16V27H-16V21H-4V11Q-21 8-21-22"/>
+<path d="M-20-15H-32Q-32 4-14 4M20-15H32Q32 4 14 4" fill="none" stroke="#91baff" stroke-width="4"/>
+<path d="M0-16 3-9 11-9 5-4 7 4 0 0-7 4-5-4-11-9-3-9Z" fill="#101f39"/>
+</g></g>
+<text x="122" y="124" font-size="41" font-weight="bold" fill="#fff">···</text>
+<text x="122" y="159" font-size="21" fill="#91baff">Pull requests</text></g><g transform="translate(504 0)" font-family="DejaVu Sans,sans-serif" text-anchor="middle">
+<rect width="244" height="184" rx="18" fill="#101f39"/>
+<g transform="translate(122 47)" fill="#bca4ff"><g class="cup" style="animation-delay:-1.1s">
+<path d="M-21-22H21Q21 8 4 11V21H16V27H-16V21H-4V11Q-21 8-21-22"/>
+<path d="M-20-15H-32Q-32 4-14 4M20-15H32Q32 4 14 4" fill="none" stroke="#bca4ff" stroke-width="4"/>
+<path d="M0-16 3-9 11-9 5-4 7 4 0 0-7 4-5-4-11-9-3-9Z" fill="#101f39"/>
+</g></g>
+<text x="122" y="124" font-size="41" font-weight="bold" fill="#fff">···</text>
+<text x="122" y="159" font-size="21" fill="#bca4ff">PR reviews</text></g><g transform="translate(756 0)" font-family="DejaVu Sans,sans-serif" text-anchor="middle">
+<rect width="244" height="184" rx="18" fill="#101f39"/>
+<g transform="translate(122 47)" fill="#ffd078"><g class="cup" style="animation-delay:-1.6500000000000001s">
+<path d="M-21-22H21Q21 8 4 11V21H16V27H-16V21H-4V11Q-21 8-21-22"/>
+<path d="M-20-15H-32Q-32 4-14 4M20-15H32Q32 4 14 4" fill="none" stroke="#ffd078" stroke-width="4"/>
+<path d="M0-16 3-9 11-9 5-4 7 4 0 0-7 4-5-4-11-9-3-9Z" fill="#101f39"/>
+</g></g>
+<text x="122" y="124" font-size="41" font-weight="bold" fill="#fff">···</text>
+<text x="122" y="159" font-size="21" fill="#ffd078">Active days</text></g></svg>

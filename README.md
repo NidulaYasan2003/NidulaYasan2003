@@ -14,7 +14,7 @@
 
 ### 🚀 About me
 
-I'm an aspiring IT&M Undergraduate who likes working on both sides of the screen. Some days I'm building a checkout flow or designing a database. Other days I'm at my desk with an ESP32, figuring out how to get hardware and software talking to each other.
+I'm an aspiring software engineer who likes working on both sides of the screen. Some days I'm building a checkout flow or designing a database. Other days I'm at my desk with an ESP32, figuring out how to get hardware and software talking to each other.
 
 I also run [GearZone LK](https://gearzone.lk). Running a tech store has given me a practical way to learn system design. When someone brings a mouse back for a warranty claim, for example, I want to be able to trace it to the right invoice in seconds.
 
@@ -49,13 +49,20 @@ Arduino · ESP32 · PlatformIO · Embedded C/C++</td></tr>
 
 ### 🏆 GitHub trophies
 
-My activity over the past year, shown as custom trophy cards.
+The past year in code reviews, pull requests, commits and active days.
 
 ![Commit, pull request, review and active day counts](./assets/trophies.svg)
 
 ### 🐍 Contribution snake
 
+Each square is a day. The bars below the calendar show weekly totals after the first refresh.
+
 ![A snake eating the squares on my GitHub contribution calendar](./assets/snake.svg)
+
+### 🗂️ Explore my code
+
+[**Velare Rentals**](https://github.com/NidulaYasan2003/velare-rentals) · A car rental website built around browsing vehicles.  
+[**Movie Ticket Booking**](https://github.com/NidulaYasan2003/movie-ticket-booking-system) · A reservation system written in C.
 
 ### 🎯 What's next
 
@@ -66,3 +73,5 @@ I want to get better at designing APIs and databases that can grow with an appli
 Building a web app, tinkering with hardware or exploring a startup idea? [Message me on LinkedIn](https://www.linkedin.com/in/nidula-yasan/). I'd love to hear what you're working on.
 
 <p align="center"><strong>Thanks for visiting my profile! ⭐</strong></p>
+
+![Animated signal waves](./assets/signal.svg)
