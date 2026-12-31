@@ -5,7 +5,7 @@
 <path d="M-20-15H-32Q-32 4-14 4M20-15H32Q32 4 14 4" fill="none" stroke="#5fe6cd" stroke-width="4"/>
 <path d="M0-16 3-9 11-9 5-4 7 4 0 0-7 4-5-4-11-9-3-9Z" fill="#101f39"/>
 </g></g>
-<text x="122" y="124" font-size="41" font-weight="bold" fill="#fff">52</text>
+<text x="122" y="124" font-size="41" font-weight="bold" fill="#fff">59</text>
 <text x="122" y="159" font-size="21" fill="#5fe6cd">Commits</text></g><g transform="translate(252 0)" font-family="DejaVu Sans,sans-serif" text-anchor="middle">
 <rect width="244" height="184" rx="18" fill="#101f39"/>
 <g transform="translate(122 47)" fill="#91baff"><g class="cup" style="animation-delay:-0.55s">
@@ -29,5 +29,5 @@
 <path d="M-20-15H-32Q-32 4-14 4M20-15H32Q32 4 14 4" fill="none" stroke="#ffd078" stroke-width="4"/>
 <path d="M0-16 3-9 11-9 5-4 7 4 0 0-7 4-5-4-11-9-3-9Z" fill="#101f39"/>
 </g></g>
-<text x="122" y="124" font-size="41" font-weight="bold" fill="#fff">37</text>
+<text x="122" y="124" font-size="41" font-weight="bold" fill="#fff">38</text>
 <text x="122" y="159" font-size="21" fill="#ffd078">Active days</text></g></svg>
